@@ -2,4 +2,4 @@
 
 Docker containeraized
 
-win streak, KDA
+win/loss streak, KDA
